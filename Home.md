@@ -18,7 +18,7 @@ _You **can** combine them_
 simple paragraf
 
 [salta qua](http://www.google.com "google")
-[salta qua](#miaob0a1 "descrizione MIAOB0A1")
+[salta qua](#user-content-miaob0a1 "descrizione MIAOB0A1")
 
 1. ciao
 2. prego
@@ -70,7 +70,7 @@ prima riga | secondo valore | terzo valore
 seconda riga | secondo valore2 | terzo valore2
 terza  riga | secondo valore3 | terzo valore3
 quarta  riga | secondo valore3 | terzo valore3
-quinta  riga | secondo valore3 | [salta qua](#miaob0a1 "MIAOB0A1")
+quinta  riga | secondo valore3 | [salta qua](#user-content-miaob0a1 "MIAOB0A1")
 
 
 insert image 
@@ -81,4 +81,3 @@ insert image
 
 
 
-# MIAOB0A1
