@@ -1,50 +1,84 @@
-<h1 id="topo">Top of page!</h1>
+You can use  one `#` all the way up to `######` six for different heading sizes.
+# Welcome to the prova wiki!
+## subtitle h2
+### subtitle h3
+#### subtitle h4
+##### subtitle h5
+###### subtitle h6
+
+*This text will be italic*
+_This will also be italic_
+
+**This text will be bold**
+__This will also be bold__
+
+_You **can** combine them_
+**You __*combine*__ them** 
+
+simple paragraf
+
+[salta qua](http://www.google.com "google")
+[salta qua](#miaob0a1 "descrizione MIAOB0A1")
+
+1. ciao
+2. prego
+3. sicuro
+    1. sottolista
+    2. sottolista
+        1. sotto sotto
+        2. sotto sotto
+
+Sometimes you want bullet points:
+
+* Start a line with a star
+* Profit!
+    * second unsorted list
+    * elem alfa
+    * elem beta
+        * beta a
+        * beta b
+        * beta c
+    * elem gamma
+    * elem zeta
+
+> balck quotes 
+> is here
+
+Alternatively,
+
+- Dashes work just as well
+- And if you have sub points, put two spaces before the dash or star:
+    - Like this
+    - And this
 
 
-<h2 id="top">Top of page!</h2>
+- [x] This is a complete item
+- [ ] This is an incomplete item
 
-1. [salta qua](http://www.google.com "accedi a google")
-1. <a href="#sotto" >salta sotto</a>
-2. ciccio
+
+single line code `MOVE a to B`
+
+    MOVE c          TO E
+    MOVE B          TO D
+
 
 <https://github.com/>
 
-chiave | valore
--------|-------
-prova con questo | val1
-prova con quello | val2
-prova con quello | val2
-
-_ciao_
-`move a to b move c to d`
-**bold**
-Un [link esempio][ex] in una frase
+| campo1 | campo2 | campo3|
+|--------|--------|-------|
+prima riga | secondo valore | terzo valore
+seconda riga | secondo valore2 | terzo valore2
+terza  riga | secondo valore3 | terzo valore3
+quarta  riga | secondo valore3 | terzo valore3
+quinta  riga | secondo valore3 | [salta qua](#miaob0a1 "MIAOB0A1")
 
 
-testo<br>
-testo<br>
-testo<br>
-testo<br>
-testo<br>
-testo<br>
-testo<br>
-testo<br>
-testo<br>
-<br>
+insert image 
 
-<a href="#top">Go to top</a>
+![Image of Yaktocat](https://octodex.github.com/images/yaktocat.png)
 
-ciao <br>
-cucu <br>
-ciao <br>
-ciao <br>
-ciao <br>
-ciao <br>
-ciao <br>
-ciao <br>
-ciao <br>
+# MIAOB0A1
 
 
-<a href="#top">Go to top</a>
 
-<a href="#topo">Go to top</a>
+# MIAOB0A1
