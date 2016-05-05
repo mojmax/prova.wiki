@@ -1,5 +1,5 @@
 <h1 id="top">Top of page!</h1>
-<h2 id="titleh2">Title H2</h2>
+<h2 id="top">Top of page!</h2>
 
 1. [salta qua](http://www.google.com "accedi a google")
 1. <a href="#sotto" >salta sotto</a>
@@ -19,25 +19,26 @@ _ciao_
 Un [link esempio][ex] in una frase
 
 
-testo
-testo
-testo
-testo
-testo
-testo
-testo
-testo
-testo
+testo<br>
+testo<br>
+testo<br>
+testo<br>
+testo<br>
+testo<br>
+testo<br>
+testo<br>
+testo<br>
+<br>
 
 
+ciao <br>
+cucu <br>
+ciao <br>
+ciao <br>
+ciao <br>
+ciao <br>
+ciao <br>
+ciao <br>
+ciao <br>
 
-
-
-
-
-
-
-
-
-
-<a href="#title2" >salta sopra</a>
+<a href="#top">Go to top</a>
